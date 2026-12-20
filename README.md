@@ -1,6 +1,6 @@
 ## Hi, I'm Adarsh 👋
 
-I build systems that sense, decide and act, from drone firmware to FPGAs to farm AI. Currently **open to Summer 2027 internships**.
+I build systems that sense, decide and act, from firmware to FPGAs to AI in Agriculture. Currently **open to Summer 2027 internships**.
 
 [Portfolio](https://theadarshbalaji.github.io) · [LinkedIn](https://www.linkedin.com/in/theadarshbalaji/) · [adarshbhyd@gmail.com](mailto:adarshbhyd@gmail.com)
 
