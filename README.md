@@ -1,10 +1,8 @@
-<a href="https://theadarshbalaji.github.io"><img src="assets/banner.svg" alt="Adarsh Balaji. I build systems that sense, decide and act. Open to Summer 2027 internships." width="100%"/></a>
+## Hi, I'm Adarsh 👋
 
-<p align="center">
-  <a href="https://theadarshbalaji.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/theadarshbalaji/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:adarshbhyd@gmail.com"><b>adarshbhyd@gmail.com</b></a>
-</p>
+I build systems that sense, decide and act, from drone firmware to FPGAs to farm AI. Currently **open to Summer 2027 internships**.
+
+[Portfolio](https://theadarshbalaji.github.io) · [LinkedIn](https://www.linkedin.com/in/theadarshbalaji/) · [adarshbhyd@gmail.com](mailto:adarshbhyd@gmail.com)
 
 I enjoy tackling real-world problems and taking the lead to bring ideas from concept to reality. I'm a junior in **Computer Engineering at Iowa State University** (minor in Cyber-Physical Systems), and I joined through the BITS Pilani – Iowa State 2+2 program.
 
@@ -51,15 +49,11 @@ Made two drone radars see the present, not 100 ms ago, on ArduPilot.
 </tr>
 </table>
 
-<p align="center"><a href="https://theadarshbalaji.github.io/#/work"><b>See every project, explained →</b></a></p>
+[See every project, explained →](https://theadarshbalaji.github.io/#/work)
 
 ### Toolbox
 
-<p>
-  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-</p>
+`C` `C++` `Python`
 
 **Embedded** ArduPilot · Cube Orange+ · TM4C123 · UART / CAN / I²C<br/>
 **Hardware** Verilog · Xilinx FPGAs (Vivado) · radar & LiDAR<br/>
