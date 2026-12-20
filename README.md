@@ -19,7 +19,7 @@ I enjoy tackling real-world problems and taking the lead to bring ideas from con
 <td width="33%" valign="top">
 
 **[Cyclops](https://theadarshbalaji.github.io/#/work/cyclops)**<br/>
-<sub>Hardware & robotics · Fall 2026</sub>
+<sub>Hardware & robotics · Aug – Dec 2026</sub>
 
 A remote-driven warehouse courier robot that maps the floor live as it drives.
 
