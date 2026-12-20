@@ -18,7 +18,7 @@ I enjoy tackling real-world problems and taking the lead to bring ideas from con
 <tr>
 <td width="33%" valign="top">
 
-**[Cyclops](https://theadarshbalaji.github.io/#/work/cyclops)**<br/>
+**[Cyclops](https://theadarshbalaji.github.io/#/projects/cyclops)**<br/>
 <sub>Hardware & robotics · Aug – Dec 2026</sub>
 
 A remote-driven warehouse courier robot that maps the floor live as it drives.
@@ -49,7 +49,7 @@ Made two drone radars see the present, not 100 ms ago, on ArduPilot.
 </tr>
 </table>
 
-[See every project, explained →](https://theadarshbalaji.github.io/#/work)
+[See every project, explained →](https://theadarshbalaji.github.io/#/projects)
 
 ### Toolbox
 
