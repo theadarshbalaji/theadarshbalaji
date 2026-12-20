@@ -1,4 +1,9 @@
-<a href="https://theadarshbalaji.github.io"><img src="assets/banner.svg" alt="Adarsh Balaji. I build systems that sense, decide and act. Open to Summer 2027 internships." width="100%"/></a>
+<a href="https://theadarshbalaji.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"/>
+    <img src="assets/banner.svg" alt="Adarsh Balaji. I build systems that sense, decide and act. Open to Summer 2027 internships." width="100%"/>
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://theadarshbalaji.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp;
