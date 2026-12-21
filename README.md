@@ -1,14 +1,14 @@
 ## Hi, I'm Adarsh 👋
 
-I build systems that sense, decide and act, from firmware to FPGAs to AI in Agriculture. Currently **open to Summer 2027 internships**.
+I build systems that sense, decide and act: drone firmware, neural networks on FPGAs and AI for agriculture. I'm looking for a Summer 2027 internship.
 
 [Portfolio](https://theadarshbalaji.github.io) · [LinkedIn](https://www.linkedin.com/in/theadarshbalaji/) · [adarshbhyd@gmail.com](mailto:adarshbhyd@gmail.com)
 
-I enjoy tackling real-world problems and taking the lead to bring ideas from concept to reality. I'm a junior in **Computer Engineering at Iowa State University** (minor in Cyber-Physical Systems), and I joined through the BITS Pilani – Iowa State 2+2 program.
+I like practical problems, and I often end up leading the team that takes an idea from a sketch to something that works. I'm a Computer Engineering junior at Iowa State University (minor in Cyber-Physical Systems) and came over from BITS Pilani through the 2+2 program.
 
 ### Right now
 
-- **AI Intern @ Landus**: forecasting and agentic-AI decision support for one of Iowa's farmer-owned cooperatives
+- **AI Intern @ Landus**: forecasting models and AI agents that help an Iowa farmer-owned cooperative make business decisions
 - **Research @ TrAC**: sensing, safety and control for Cy4CEA, Iowa State's indoor hydroponics testbed
 - **Previously, Engineering Intern @ Marut Drones**: ArduPilot firmware and radar work for crop-spraying drones
 
@@ -41,7 +41,7 @@ A neural network on an FPGA that predicts power spikes and switches loads in 950
 **[Radar Latency Fix](https://github.com/theadarshbalaji/DelayOptimization)**<br/>
 <sub>Hardware & robotics · 2026</sub>
 
-Made two drone radars see the present, not 100 ms ago, on ArduPilot.
+Cut the lag on two drone radars that were reporting what they saw 100 ms earlier.
 
 <sub>C++ · ArduPilot · UART</sub>
 
